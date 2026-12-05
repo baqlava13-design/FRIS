@@ -1,3 +1,5 @@
-FrisMeesters V1.3.5
+FrisMeesters V1.3.6
 
-Full-width comparison and local generated window illustration. Other external photos retained. Run npm start. Railway health: /health. Set WHATSAPP_NUMBER and CONTACT_EMAIL.
+Secondary split hero with local before/after image and WhatsApp CTA.
+Run npm start. Railway healthcheck: /health. Set WHATSAPP_NUMBER and CONTACT_EMAIL.
+Other external images unchanged.
