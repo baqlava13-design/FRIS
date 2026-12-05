@@ -18,3 +18,13 @@
 
 .footer-contact{display:grid;gap:6px;margin:12px 0;overflow-wrap:anywhere}.footer-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .hero-image{position:relative}.travel-stamp{position:absolute;right:24px;bottom:30px;width:144px;height:144px;border-radius:50%;background:#fff;color:#123E37;border:3px solid #14785F;outline:1px dashed #14785F;outline-offset:-10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);box-shadow:0 3px 14px #0002;z-index:2}.travel-stamp span{font-size:25px;line-height:1}.travel-stamp strong{font-size:14px;line-height:1.2}.travel-stamp small{position:static!important;background:none!important;color:#14785F!important;font-size:9px;margin-top:8px}.calc-section{scroll-margin-top:24px}.calc-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:start;margin-top:24px}.calc-items{border-top:1px solid #d8e9e3}.calc-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #d8e9e3}.calc-row small{display:block;color:#52655e}.calc-counter{display:flex;align-items:center;gap:10px}.calc-counter button{width:44px;height:44px;border:1px solid #14785F;background:white;color:#123E37;border-radius:8px;font-size:22px;cursor:pointer}.calc-counter button:disabled{opacity:.35;cursor:default}.calc-counter output{min-width:24px;text-align:center}.calc-summary{background:#D8E9E3;padding:28px;border-radius:12px;color:#123E37}.calc-line{display:flex;justify-content:space-between;gap:12px;margin:12px 0}.calc-line[hidden]{display:none}.calc-total{font-size:40px;font-weight:750;border-top:1px solid #9ab9ae;padding-top:12px}.calc-summary small{display:block;line-height:1.5}.calc-submit{display:block!important;background:#123E37!important;color:white!important;text-align:center;margin:18px 0 10px}.calc-submit[aria-disabled=true]{opacity:.5;cursor:default}.calc-custom{font-size:14px;margin-top:16px}@media(max-width:720px){.calc-grid{grid-template-columns:1fr;gap:20px}.calc-summary{padding:20px}.travel-stamp{width:110px;height:110px;right:15px;bottom:20px}.travel-stamp strong{font-size:11px}.travel-stamp small{font-size:7px}.calc-row strong{font-size:15px}}
+
+/* V1.4.0: compact service photography on mobile only */
+@media (max-width:760px){
+  .services{row-gap:16px}
+  .services img,.service-detail img{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:180px;object-fit:cover;object-position:center;border-radius:12px}
+  .services h3{margin:8px 0 4px}
+  .services p{margin:0 0 6px;line-height:1.4}
+  .service-detail{gap:16px;padding:16px 0}
+  .service-detail p{margin:8px 0;line-height:1.5}
+}

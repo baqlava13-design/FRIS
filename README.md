@@ -6,3 +6,7 @@ Run npm start. Railway healthcheck: /health.
 Other external images unchanged.
 
 V1.3.8: calculator, 20 km werkgebied, minimum €79 na korting, geen voorrijkosten. Diensten op maat blijven op aanvraag.
+
+V1.3.9: WhatsApp-links openen in een nieuw tabblad; calculator bewaart aantallen in sessionStorage. Mobiele app-overgang wordt door browser/OS bepaald.
+
+V1.4.0: mobiele dienstfoto’s 16:9, maximaal 180 px, 12 px radius; compactere dienstensecties. Desktop ongewijzigd.
