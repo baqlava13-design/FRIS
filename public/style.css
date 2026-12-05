@@ -28,3 +28,6 @@
   .service-detail{gap:16px;padding:16px 0}
   .service-detail p{margin:8px 0;line-height:1.5}
 }
+
+/* V1.4.3: subtle hero stamp */
+.hero-image .travel-stamp{width:90px;height:90px;right:20px;bottom:20px;border:1px solid #14785F;outline:none;transform:rotate(-5deg);box-shadow:0 2px 6px #0001;background:#fffffff5}.hero-image .travel-stamp span{font-size:15px}.hero-image .travel-stamp strong{font-size:10px;line-height:1.15}.hero-image .travel-stamp small{font-size:7px;margin-top:4px;padding:0!important}@media(max-width:720px){.hero-image .travel-stamp{width:76px;height:76px;right:12px;bottom:12px}.hero-image .travel-stamp span{font-size:13px}.hero-image .travel-stamp strong{font-size:8px}.hero-image .travel-stamp small{font-size:6px}}
