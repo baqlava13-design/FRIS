@@ -1,0 +1,9 @@
+# FrisMeesters V1.0
+
+Railway: pak de ZIP uit, upload de inhoud naar een GitHub repository en maak een Railway project vanuit die repository. Startcommando npm start. Geen database of dependencies nodig.
+
+Variables: WHATSAPP_NUMBER (internationaal, bijvoorbeeld 316 gevolgd door de overige cijfers, zonder +), CONTACT_EMAIL. Voeg het domein toe via Railway Networking en volg de DNS instructies.
+
+Lokaal: Node 20+, npm start, http://localhost:3000.
+
+Voor livegang: controleer tarieven, minimumorder, werkgebied, btw, bedrijfsgegevens/KVK, voorwaarden en privacyverklaring. Vervang het externe Unsplash sfeerbeeld door een eigen of aantoonbaar gelicentieerde lokale foto. Zonder WhatsApp nummer leiden CTA's naar contact. Voeg analytics en toestemmingsbeheer pas toe na configuratie. Geen echte reviews of landelijke dekking geclaimd. Deze versie gebruikt statische HTML en Node HTTP in plaats van Next.js om de build eenvoudig te houden.
