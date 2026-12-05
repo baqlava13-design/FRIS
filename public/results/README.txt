@@ -1,0 +1,1 @@
+Plaats echte voor.webp en na.webp met dezelfde afmetingen en camerahoek. De sectie verschijnt automatisch wanneer beide afbeeldingen laden.
